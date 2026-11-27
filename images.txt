@@ -1,1 +1,1 @@
-qdrant/qdrant:v1.20.0
+rustfs/rustfs:1.0.7
